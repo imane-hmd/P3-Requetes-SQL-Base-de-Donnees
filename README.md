@@ -118,7 +118,6 @@ Les analyses peuvent aider les équipes métiers à identifier les concentration
 | Document technique | Dictionnaire de données, schéma relationnel, code SQL de création des tables et captures de la base | [Consulter le document](Livrables/Hamidouche_Imane_1_document_technique_102026.pdf) |
 | Liste des requêtes SQL | Douze questions métiers, code SQL et résultats associés | [Consulter les requêtes](Livrables/Hamidouche_Imane_2_liste_requetes_102026.pdf) |
 | Présentation de la méthodologie | Démarche, contrôles de chargement et synthèse des résultats | [Consulter la présentation PDF](Livrables/Hamidouche_Imane_3_methodologie_102026.pdf) |
-| Grille d'autoévaluation | Vérification des attendus pédagogiques du projet | [Consulter la grille](Livrables/Hamidouche_Imane_4_grille_autoevaluation_102026.pdf) |
 
 Pour la diffusion publique, les lignes de données individuelles et les adresses visibles dans deux captures ont été masquées dans les copies PDF du document technique et de la présentation. Le code SQL, les schémas et les résultats agrégés ont été conservés.
 
